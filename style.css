@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+}
+
+form {
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.08);
+    width: 100%;
+}
+
+.field-group,
+.checkbox-group {
+    margin-bottom: 15px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+    transform: translateY(2px);
+}
+
+input[type="submit"],
+#resendBtn {
+    width: 100%;
+    padding: 12px;
+    background-color: #b700ff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover:not(:disabled),
+#resendBtn:hover:not(:disabled) {
+    opacity: 0.9;
+}
+
+input[type="submit"]:disabled,
+#resendBtn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.errorMessage {
+    display: block;
+    margin-top: 8px;
+    color: #c0392b;
+    font-size: 0.9rem;
+    min-height: 1.2rem;
+}
+
+.message {
+    margin-bottom: 15px;
+    color: #0a7;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-align: center;
+    min-height: 1.2rem;
+}
