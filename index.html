@@ -3,12 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Javascript Bootcamp Task 3</title>
+    <title>Signup Portal</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
-        <h2>Sign Up</h2>
+        <h2>Signup Portal</h2>
         <div id="message" class="message" aria-live="polite"></div>
         <form id="signup" novalidate>
         <div class="field-group">
@@ -37,7 +37,13 @@
     <button id="resendBtn" disabled type="button">
         Resend Verification
     </button>
+    <div class="output-section">
+        <h3>Asynchronous</h3>
+        <div id="syncLog" class="log"></div>
+        <div id="studentRecords" class="student-list"></div>
     </div>
-    <script src="app.js" defer></script>
+    </div>
+    <script src="validation.js" defer></script>
+    <script src="async.js" defer></script>
 </body>
 </html>
